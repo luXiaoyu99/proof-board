@@ -4,3 +4,8 @@ runtime/
 Thumbs.db
 desktop.ini
 .folder-icon-backup.json
+.vscode/
+
+# Local Windows folder-icon files (not part of the project)
+icon.ico
+/src/
